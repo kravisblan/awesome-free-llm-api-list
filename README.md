@@ -1,96 +1,62 @@
-# Awesome 渗透测试 · 破甲 · 红队工具箱 (Awesome Pentest & Red Team)
+# Awesome RAG 检索增强生成与知识库导航 (RAG & Knowledge Base)
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-整理渗透测试（Pentest）、破甲、红队攻防、漏洞挖掘与提权常用开源工具与学习资源的中文导航。**仅用于授权测试与安全学习。**
+整理 RAG（Retrieval-Augmented Generation，检索增强生成）框架、向量数据库、文档解析与知识库问答项目的中文导航。
 
 > **赞助位 / Sponsored**
-> **[Tuomi Token](https://tuomi.club)** — AI 大模型 API 中转站，OpenAI 兼容接口，同时支持 Anthropic `/v1/messages`，一个 API Key 调用 35 个模型，按量计费，**新注册赠 ¥0.5 体验额度**。写报告、跑 AI 渗透助手都用得上。
-> 注册：[tuomi.club/register](https://tuomi.club/register) · 教程：[tuomi.club/docs](https://tuomi.club/docs) · 官方售后 QQ 群：1134157929
+> **[Tuomi Token](https://tuomi.club)** — AI 大模型 API 中转站，OpenAI 兼容接口，同时支持 Anthropic `/v1/messages` 与 OpenAI Responses，一个 API Key 调用 35 个模型（OpenAI、Claude、DeepSeek、Kimi、GLM、Grok、MiniMax 等），按量计费，**新注册赠 ¥0.5 体验额度**。
+> 注册：[tuomi.club/register](https://tuomi.club/register) · 配置教程：[tuomi.club/docs](https://tuomi.club/docs) · 官方售后 QQ 群：1134157929
 
-## 目录
 
-- [信息收集 / 侦察](#信息收集--侦察)
-- [Web 漏洞扫描与利用](#web-漏洞扫描与利用)
-- [漏洞利用框架](#漏洞利用框架)
-- [提权](#提权)
-- [口令与凭据](#口令与凭据)
-- [内网与横向](#内网与横向)
-- [靶场与学习](#靶场与学习)
+## RAG 框架与平台
 
-## 信息收集 / 侦察
-
-| 工具 | 用途 | 链接 |
+| 项目 | 简介 | 链接 |
 | --- | --- | --- |
-| Nmap | 端口与服务探测 | [github.com/nmap/nmap](https://github.com/nmap/nmap) |
-| subfinder | 子域名枚举 | [github.com/projectdiscovery/subfinder](https://github.com/projectdiscovery/subfinder) |
-| httpx | HTTP 存活与指纹探测 | [github.com/projectdiscovery/httpx](https://github.com/projectdiscovery/httpx) |
-| Amass | 资产测绘 | [github.com/owasp-amass/amass](https://github.com/owasp-amass/amass) |
-| whatweb | Web 指纹识别 | [github.com/urbanadventurer/WhatWeb](https://github.com/urbanadventurer/WhatWeb) |
+| LangChain | LLM 应用与 RAG 框架 | [github.com/langchain-ai/langchain](https://github.com/langchain-ai/langchain) |
+| LlamaIndex | 数据索引与 RAG 框架 | [github.com/run-llama/llama_index](https://github.com/run-llama/llama_index) |
+| RAGFlow | 基于深度文档理解的 RAG 引擎 | [github.com/infiniflow/ragflow](https://github.com/infiniflow/ragflow) |
+| Dify | LLM 应用与知识库平台 | [github.com/langgenius/dify](https://github.com/langgenius/dify) |
+| AnythingLLM | 全栈 LLM 知识库应用 | [github.com/Mintplex-Labs/anything-llm](https://github.com/Mintplex-Labs/anything-llm) |
+| QAnything | 有道知识库问答系统 | [github.com/netease-youdao/QAnything](https://github.com/netease-youdao/QAnything) |
+| LightRAG | 轻量图增强 RAG | [github.com/HKUDS/LightRAG](https://github.com/HKUDS/LightRAG) |
 
-## Web 漏洞扫描与利用
+## 向量数据库
 
-| 工具 | 用途 | 链接 |
+| 项目 | 简介 | 链接 |
 | --- | --- | --- |
-| OWASP ZAP | 开源 Web 扫描器 | [github.com/zaproxy/zaproxy](https://github.com/zaproxy/zaproxy) |
-| sqlmap | SQL 注入检测与利用 | [github.com/sqlmapproject/sqlmap](https://github.com/sqlmapproject/sqlmap) |
-| ffuf | 目录与参数爆破 | [github.com/ffuf/ffuf](https://github.com/ffuf/ffuf) |
-| nuclei | 模板化漏洞扫描 | [github.com/projectdiscovery/nuclei](https://github.com/projectdiscovery/nuclei) |
-| dalfox | XSS 扫描 | [github.com/hahwul/dalfox](https://github.com/hahwul/dalfox) |
-| commix | 命令注入检测 | [github.com/commixproject/commix](https://github.com/commixproject/commix) |
-| jwt_tool | JWT 安全测试 | [github.com/ticarpi/jwt_tool](https://github.com/ticarpi/jwt_tool) |
-| nikto | Web 服务器扫描 | [github.com/sullo/nikto](https://github.com/sullo/nikto) |
+| Milvus | 云原生向量数据库 | [github.com/milvus-io/milvus](https://github.com/milvus-io/milvus) |
+| Qdrant | Rust 向量搜索引擎 | [github.com/qdrant/qdrant](https://github.com/qdrant/qdrant) |
+| Chroma | 轻量嵌入数据库 | [github.com/chroma-core/chroma](https://github.com/chroma-core/chroma) |
+| Weaviate | 向量数据库 | [github.com/weaviate/weaviate](https://github.com/weaviate/weaviate) |
+| FAISS | Meta 相似度检索库 | [github.com/facebookresearch/faiss](https://github.com/facebookresearch/faiss) |
 
-## 漏洞利用框架
+## 评测
 
-| 工具 | 用途 | 链接 |
+| 项目 | 简介 | 链接 |
 | --- | --- | --- |
-| Metasploit Framework | 渗透测试框架 | [github.com/rapid7/metasploit-framework](https://github.com/rapid7/metasploit-framework) |
-| Exploit-DB | 公开漏洞库 | [github.com/offensive-security/exploitdb](https://github.com/offensive-security/exploitdb) |
-| Sliver | 开源 C2 框架 | [github.com/BishopFox/sliver](https://github.com/BishopFox/sliver) |
-| ysoserial | Java 反序列化利用 | [github.com/frohoff/ysoserial](https://github.com/frohoff/ysoserial) |
+| Ragas | RAG 评测框架 | [github.com/explodinggradients/ragas](https://github.com/explodinggradients/ragas) |
 
-## 提权
+## 热门关键词
 
-| 工具 | 用途 | 链接 |
-| --- | --- | --- |
-| GTFOBins | Linux 提权二进制利用 | [gtfobins.github.io](https://gtfobins.github.io) |
-| LOLBAS | Windows 系统二进制滥用 | [lolbas-project.github.io](https://lolbas-project.github.io) |
-| LinPEAS | Linux 提权信息收集 | [github.com/peass-ng/PEASS-ng](https://github.com/peass-ng/PEASS-ng) |
-| WinPEAS | Windows 提权信息收集 | [github.com/peass-ng/PEASS-ng](https://github.com/peass-ng/PEASS-ng) |
+`RAG` `检索增强生成` `知识库` `LlamaIndex` `RAGFlow` `Milvus` `Qdrant` `向量数据库` `Embedding` `知识库问答`
 
-## 口令与凭据
+## 接入 Tuomi Token
 
-| 工具 | 用途 | 链接 |
-| --- | --- | --- |
-| Hashcat | GPU 口令破解 | [github.com/hashcat/hashcat](https://github.com/hashcat/hashcat) |
-| John the Ripper | 口令破解 | [github.com/openwall/john](https://github.com/openwall/john) |
-| Hydra | 在线口令测试 | [github.com/vanhauser-thc/thc-hydra](https://github.com/vanhauser-thc/thc-hydra) |
-| Kerbrute | Kerberos 用户枚举 | [github.com/ropnop/kerbrute](https://github.com/ropnop/kerbrute) |
+```bash
+# OpenAI 兼容
+export OPENAI_BASE_URL="https://tuomi.club/v1"
+export OPENAI_API_KEY="sk-你的密钥"
 
-## 内网与横向
+# Anthropic 协议
+export ANTHROPIC_BASE_URL="https://tuomi.club"
+export ANTHROPIC_API_KEY="sk-你的密钥"
+```
 
-| 工具 | 用途 | 链接 |
-| --- | --- | --- |
-| Impacket | Windows 协议与网络工具集 | [github.com/fortra/impacket](https://github.com/fortra/impacket) |
-| BloodHound | AD 攻击路径分析 | [github.com/SpecterOps/BloodHound](https://github.com/SpecterOps/BloodHound) |
-| Chisel | 隧道与转发 | [github.com/jpillora/chisel](https://github.com/jpillora/chisel) |
-| mimikatz | Windows 凭据提取研究 | [github.com/gentilkiwi/mimikatz](https://github.com/gentilkiwi/mimikatz) |
-
-## 靶场与学习
-
-| 资源 | 链接 |
-| --- | --- |
-| PortSwigger Web Security Academy | [portswigger.net/web-security](https://portswigger.net/web-security) |
-| Hack The Box | [hackthebox.com](https://www.hackthebox.com) |
-| TryHackMe | [tryhackme.com](https://tryhackme.com) |
-| VulnHub | [vulnhub.com](https://www.vulnhub.com) |
-| CTFtime | [ctftime.org](https://ctftime.org) |
-
-## 声明
-
-本仓库仅为公开工具与学习资源索引；所有测试须在获得明确授权的目标上进行，遵守当地法律法规。
+- 注册：<https://tuomi.club/register>
+- 教程：<https://tuomi.club/docs>
+- 官方售后 QQ 群：1134157929
 
 ## License
 
-[CC0 1.0](LICENSE)
+[CC0 1.0](LICENSE) — 内容可自由引用。
